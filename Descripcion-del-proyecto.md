@@ -1,6 +1,13 @@
-Para el proyecto se divide en varias secciones:
+## OBJETIVOS
+* Desarrollar una aplicación Web que involucre el uso de servidores Web y procesos asíncronos en
+background.
+* Diseñar escenarios de prueba que permitan medir la capacidad máxima que pueden soportar algunos
+componentes del sistema. El resultado debe expresarse en el documento del plan de análisis de
+capacidad con el que se simula el acceso, la carga, el estrés y la utilización de la aplicación.
+* Ejecutar las pruebas de estrés que permitan dimensionar la capacidad de una aplicación y su
+infraestructura de soporte con base al plan de pruebas.
 
-## Desarrollo de las Apis
+## Descripcion de las Apis a desarrollar
 
 <h4><u>Creacion de cuenta</u></h4>
 <code>/api/auth/signup</code></br>
