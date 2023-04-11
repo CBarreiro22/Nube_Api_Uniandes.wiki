@@ -1,4 +1,6 @@
-## OBJETIVOS
+## Descripcion del proyecto
+
+### OBJETIVOS
 * Desarrollar una aplicación Web que involucre el uso de servidores Web y procesos asíncronos en
 background.
 * Diseñar escenarios de prueba que permitan medir la capacidad máxima que pueden soportar algunos
@@ -7,7 +9,7 @@ capacidad con el que se simula el acceso, la carga, el estrés y la utilización
 * Ejecutar las pruebas de estrés que permitan dimensionar la capacidad de una aplicación y su
 infraestructura de soporte con base al plan de pruebas.
 
-## Descripcion de las Apis a desarrollar
+### Descripcion de las Apis a desarrollar
 
 <h4><u>Creacion de cuenta</u></h4>
 <code>/api/auth/signup</code></br>
