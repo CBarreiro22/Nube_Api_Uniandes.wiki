@@ -1,5 +1,5 @@
 # Integrantes
-* [Informacion de los integrantes]()
+* [Informacion de los integrantes](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/Integrantes)
 # Documents
 * [Arquitectura conclusiones y consideraciones]()
 * [Analisis de capacidad]()
