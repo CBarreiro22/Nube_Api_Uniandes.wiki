@@ -12,3 +12,4 @@ Para esta primera entrega se realizo por medio de AWS Academy por medio del labo
 * Instancia tipo t3 small
 * 2CPU 
 * OS: ubuntu-jammy-22.04
+* Ram 2GB
