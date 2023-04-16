@@ -24,7 +24,7 @@ Para esta primera entrega se realizo por medio de AWS Academy por medio del labo
 ## Desarrollo del ambiente
 Para el desarrollo del ambiente se creo un servicio para gunicorn, celery, redis y la respectiva configuracion de nginx como proxy
 
-<code>/etc/systemd/system/API.service</code>
+<code>/etc/systemd/system/API.service</code><br>
 
 ```shell
 [Unit]
@@ -71,4 +71,20 @@ WantedBy=multi-user.target
 ```bash
 #!/bin/bash
 celery -A WORKER.queue worker -l info
+```
+
+Finalmente para nginx se realiza la siguiente configuración:
+
+<code> /etc/nginx/sites-available/API </code>
+
+```shell
+server {
+    listen 80;
+    server_name   3.218.249.152 3.218.249.152;
+
+    location / {
+        include proxy_params;
+        proxy_pass http://unix:/home/ubuntu/Nube_Api_Uniandes/API/API.sock;
+    }
+}
 ```
