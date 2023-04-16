@@ -88,3 +88,10 @@ server {
     }
 }
 ```
+
+## Prueba
+Se realiza de acuerdo a la IP de la maquina se verifica si se esta ejecutando el flask por el puerto 80
+
+<div align="center">
+<img src="https://user-images.githubusercontent.com/111206402/232323916-eab00234-2c66-4139-ad54-5be7772850ff.png" width="700">
+</div>
