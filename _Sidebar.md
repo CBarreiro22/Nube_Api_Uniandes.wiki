@@ -6,5 +6,4 @@
 * [Analisis de capacidad]()
 * [Detalle de los endpoint en postman]()
 # Ambientes
-## Primera Entrega
-* [Ambiente desarrollado]()
+* [Ambiente desarrollado Entrega 1]()
