@@ -1,9 +1,9 @@
-# Integrantes
+# INTEGRANTES
 * [Informacion de los integrantes](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/Integrantes)
-# Documents
-### Primera Entrega
+# DOCUMENTACION
+# Primera Entrega
 * [Arquitectura conclusiones y consideraciones](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/Arquitectura)
 * [Analisis de capacidad]()
-* [Detalle de los endpoint en postman]()
+* [Detalle de los endpoint en postman](https://documenter.getpostman.com/view/23921893/2s93XyTNsU)
 # Ambientes
 * [Ambiente desarrollado Entrega 1]()
