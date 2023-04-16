@@ -1,5 +1,3 @@
-## Descripcion del proyecto
-
 ### OBJETIVOS
 * Desarrollar una aplicación Web que involucre el uso de servidores Web y procesos asíncronos en
 background.
