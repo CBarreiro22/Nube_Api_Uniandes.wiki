@@ -15,7 +15,7 @@ Para esta primera entrega se realizo por medio de AWS Academy por medio del labo
 * Ram 2GB
 
 ## Servicios o herramientas instaladas en las instancia
-* Postgrel
+* PostgreSQL 14.7
 * Redis
 * Python 3.10
 * gunicorn
