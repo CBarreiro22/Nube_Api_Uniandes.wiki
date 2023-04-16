@@ -13,3 +13,10 @@ Para esta primera entrega se realizo por medio de AWS Academy por medio del labo
 * 2CPU 
 * OS: ubuntu-jammy-22.04
 * Ram 2GB
+
+## Servicios o herramientas instaladas en las instancia
+* Postgrel
+* Redis
+* Python 3.10
+* gunicorn
+* nginx
