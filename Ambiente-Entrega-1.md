@@ -19,4 +19,4 @@ Para esta primera entrega se realizo por medio de AWS Academy por medio del labo
 * Redis
 * Python 3.10
 * gunicorn
-* nginx
+* ginx version: nginx/1.18.0 (Ubuntu) --> Utilizado como proxy de la aplicacion
