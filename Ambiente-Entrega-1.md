@@ -2,7 +2,7 @@
 
 Para esta primera entrega se realizo por medio de AWS Academy por medio del laboratorio que se nos compartio dentro del curso
 
-<img src="https://user-images.githubusercontent.com/111206402/232313233-ec380658-8819-44e4-bab3-36c1c7c1c4ec.png" width="200px" align="center">
+<img align="center" src="https://user-images.githubusercontent.com/111206402/232313233-ec380658-8819-44e4-bab3-36c1c7c1c4ec.png" width="500px">
 
 ![image](https://user-images.githubusercontent.com/111206402/232313279-36706368-b627-4c16-b709-e250901e16f2.png)
 
