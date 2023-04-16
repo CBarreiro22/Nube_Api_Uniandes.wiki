@@ -20,3 +20,30 @@ Para esta primera entrega se realizo por medio de AWS Academy por medio del labo
 * Python 3.10
 * gunicorn
 * nginx version: nginx/1.18.0 (Ubuntu) --> Utilizado como proxy de la aplicacion
+
+## Desarrollo del ambiente
+Para el desarrollo del ambiente se creo un servicio para gunicorn, celery, redis y la respectiva configuracion de nginx como proxy
+
+<code>/etc/systemd/system/API.service</code>
+
+```shell
+[Unit]
+Description=Gunicorn instance to serve APINUBE 
+After=network.target
+
+[Service]
+User=ubuntu
+Group=ubuntu
+WorkingDirectory=/home/ubuntu/Nube_Api_Uniandes/API
+ExecStart=/home/ubuntu/Nube_Api_Uniandes/API/started.sh
+
+[Install]
+WantedBy=multi-user.target
+```
+
+> started.sh
+
+```bash
+#!/bin/bash
+gunicorn --workers 3 --bind unix:API.sock -m 007 app:app
+```
