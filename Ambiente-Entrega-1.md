@@ -94,4 +94,6 @@ Se realiza de acuerdo a la IP de la maquina se verifica si se esta ejecutando el
 
 <div align="center">
 <img src="https://user-images.githubusercontent.com/111206402/232323916-eab00234-2c66-4139-ad54-5be7772850ff.png" width="1000">
+<img src="https://user-images.githubusercontent.com/111206402/232324032-e38f01ca-c772-47b6-9f01-46f834fcff7e.png" width="700">
+
 </div>
