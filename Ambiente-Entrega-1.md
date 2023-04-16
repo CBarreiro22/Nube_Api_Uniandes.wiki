@@ -47,3 +47,28 @@ WantedBy=multi-user.target
 #!/bin/bash
 gunicorn --workers 3 --bind unix:API.sock -m 007 app:app
 ```
+
+<hr>
+<code>/etc/systemd/system/celeryAPI.service</code>
+
+```shell
+[Unit]
+Description=Gunicorn instance to serve APINUBE 
+After=network.target
+
+[Service]
+User=ubuntu
+Group=ubuntu
+WorkingDirectory=/home/ubuntu/Nube_Api_Uniandes
+ExecStart=/home/ubuntu/Nube_Api_Uniandes/startedCelery.sh
+
+[Install]
+WantedBy=multi-user.target
+```
+
+<code>startedCelery.sh</code>
+
+```bash
+#!/bin/bash
+celery -A WORKER.queue worker -l info
+```
