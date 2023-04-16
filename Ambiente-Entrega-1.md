@@ -9,7 +9,7 @@ Para esta primera entrega se realizo por medio de AWS Academy por medio del labo
 </div>
 
 ## Caracteristicas del ambiente
-* Instancia tipo t3 small
+* Instancia tipo T3 small
 * 2CPU 
 * OS: ubuntu-jammy-22.04
 * Ram 2GB
