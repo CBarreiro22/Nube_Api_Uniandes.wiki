@@ -73,7 +73,8 @@ WantedBy=multi-user.target
 #!/bin/bash
 celery -A WORKER.queue worker -l info
 ```
-
+<hr>
+<H2>NGINX</H2>
 Finalmente para nginx se realiza la siguiente configuración:
 
 <code> /etc/nginx/sites-available/API </code>
