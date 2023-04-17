@@ -9,10 +9,18 @@ Para esta primera entrega se realizo por medio de AWS Academy por medio del labo
 </div>
 
 ## Caracteristicas del ambiente
-* Instancia tipo T3 small
+### Escenario 1
+* Instancia tipo T2 small
 * 2CPU 
 * OS: ubuntu-jammy-22.04
-* Ram 2GB
+* Ram 1GB
+* 20 GB de almacenamiento
+
+### Escenario 2
+* Instancia tipo T2 medium
+* 2CPU 
+* OS: ubuntu-jammy-22.04
+* Ram 4GB
 * 20 GB de almacenamiento
 
 ## Servicios o herramientas instaladas en las instancia
