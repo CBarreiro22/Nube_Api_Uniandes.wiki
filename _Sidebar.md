@@ -9,3 +9,5 @@
 * [Descripción de la entrega 1](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/Descripcion-del-Proyecto)
 # AMBIENTES
 * [Ambiente desarrollado Entrega 1](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/Ambiente-Entrega-1)
+# Ejecución de pruebas
+* [Evidencias de pruebas](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/Evidencias-de-prueba-entrega)
