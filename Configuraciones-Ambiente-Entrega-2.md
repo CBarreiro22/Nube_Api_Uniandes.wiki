@@ -31,6 +31,11 @@ gunicorn --workers 3 --bind unix:api.sock -m 007 app:app
    * ```systemctl start apiGunicorn.service```
    * ```systemctl enable apiGunicorn.service```
    * ```systemctl status apiGunicorn.service```
+
+<div align="center">
+<img src="https://user-images.githubusercontent.com/111206402/233483290-d370f9d0-08d9-47d8-b37d-2adc7a13591c.png" width="500px">
+</div>
+
 9. Procedemos a configurar nginx, dado a esto ejecutamos el siguiente comando: ```nano /etc/nginx/sites-available/apiNginx```
 10. Escribimos lo siguiente:
 ```
