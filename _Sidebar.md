@@ -11,6 +11,6 @@
 * [Escenario y pruebas de Estrés API REST y batch]()
 # AMBIENTES
 * [Ambiente desarrollado Entrega 1](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/Ambiente-Entrega-1)
-* [Ambiente desarrollado Entrega 2]()
+* [Ambiente desarrollado Entrega 2](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/Desarrollo-Ambiente-Segunda-Entrega)
 # Ejecución de pruebas
-* [Evidencias de pruebas](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/Evidencias-de-prueba-entrega)
+* [Evidencias de pruebas Entrega 1](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/Evidencias-de-prueba-entrega)
