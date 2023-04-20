@@ -71,4 +71,5 @@ http {
 14. SI ejecuta correctamente reiniciamos el servicio nginx ```systemctl restart nginx```
 15. Ahora dejamos nginx full para que la aplicacion solo se muestre por nginx, dado a esto ejecutamos lo sigueinte:
     * ```ufw delete allow 5000```
-    * ```ufw allow 'Nginx Full```
+    * ```ufw allow 'Nginx Full'```
+16. Comprobar en el navegador que aparesca Not found como se muestra a continuacion:
