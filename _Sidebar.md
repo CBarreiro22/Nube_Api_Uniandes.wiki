@@ -13,7 +13,7 @@
 ## Ambiente Entrega 1
 * [Ambiente desarrollado Entrega 1](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/Ambiente-Entrega-1)
 ## Ambiente Entrega 2
-  * [COnfiguracion Ambientes]()
+  * [COnfiguracion Ambientes](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/Configuraciones-Ambiente-2)
   * [Caracteristicas y funcionamiento]()
 # EJECUCION DE PRUEBAS
 * [Evidencias de pruebas Entrega 1](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/Evidencias-de-prueba-entrega)
