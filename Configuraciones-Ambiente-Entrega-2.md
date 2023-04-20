@@ -34,7 +34,7 @@ gunicorn --workers 3 --bind unix:api.sock -m 007 app:app
 
 </br>
 <div align="center">
-<img src="https://user-images.githubusercontent.com/111206402/233483290-d370f9d0-08d9-47d8-b37d-2adc7a13591c.png" width="100px">
+<img src="https://user-images.githubusercontent.com/111206402/233483290-d370f9d0-08d9-47d8-b37d-2adc7a13591c.png" width="200px">
 </div>
 </br>
 
