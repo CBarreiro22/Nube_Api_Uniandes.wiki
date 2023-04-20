@@ -67,4 +67,8 @@ http {
 }
 ```
 12.  Ejecutamos el siguiente comando ```ln -s /etc/nginx/sites-available/apiNginx /etc/nginx/sites-enabled```
- 
+13. Realizamos verificacion de errores ```nginx -t``` en nginx
+14. SI ejecuta correctamente reiniciamos el servicio nginx ```systemctl restart nginx```
+15. Ahora dejamos nginx full para que la aplicacion solo se muestre por nginx, dado a esto ejecutamos lo sigueinte:
+    * ```ufw delete allow 5000```
+    * ```ufw allow 'Nginx Full```
