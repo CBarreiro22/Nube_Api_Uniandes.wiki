@@ -16,6 +16,7 @@
 * [Caracteristicas y funcionamiento]()
 ### Configuraciones ambientes
 * [Configuracion maquina virtual API](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/Configuraciones-Ambiente-Entrega-2)
+* [Configuracion maquina virtual JMeter]()
 
 # EJECUCION DE PRUEBAS
 * [Evidencias de pruebas Entrega 1](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/Evidencias-de-prueba-entrega)
