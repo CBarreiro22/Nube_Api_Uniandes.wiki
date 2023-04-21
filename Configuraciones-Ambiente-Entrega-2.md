@@ -49,7 +49,7 @@ server {
     }
 }
 ```
-11. Procedmos ir al archivo de configuracion y modificamos solo el usuario al cual pertenece el servidor y guardamos:
+11. Procedmos ir al archivo de configuracion en la siguiente ruta ```/etc/nginx/nginx.conf``` y modificamos solo el usuario al cual pertenece el servidor y guardamos:
 ```shell
 user [USER];
 
