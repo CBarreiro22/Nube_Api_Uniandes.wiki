@@ -3,7 +3,7 @@
 
 1. Se procede a descargar el repositorio con ```git clone```
 2. Ejcutar el comando ```sudo su```
-3. Se ingresa al path Nube_Api_Uniandes/API/ y se ejecuta ```pip install -r requirenment.txt```
+3. Se ingresa al path Nube_Api_Uniandes/API/ y se ejecuta ```pip install -r requirements.txt```
 4. Se procede a ejecutar lo siguiente:
    * pip install wheel
    * pip install gunicorn flask
