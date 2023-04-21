@@ -19,12 +19,12 @@ Group=[USER]
 WorkingDirectory=/home/[USER]/Nube_Api_Uniandes/API
 ExecStart=/home/[USER]/Nube_Api_Uniandes/API/comando.sh
 ```
-6. Procedemos a crear el archivo ejecutable sh ```vi ~/Nube_Api_Uniandes/API/comando.sh``` y escribimos lo siguiente:
+6. Procedemos a crear el archivo ejecutable sh ```vi /Home/[USER]/Nube_Api_Uniandes/API/comando.sh``` y escribimos lo siguiente:
 ```shell
 #!/bin/bash
 gunicorn --workers 3 --bind unix:api.sock -m 007 app:app
 ```
-7. Proporcionamos los respectivos permisos al archivo comando.sh ```chmod a+x comando.sh```
+7. Proporcionamos los respectivos permisos al archivo comando.sh ```chmod a+x /Home/[USER]/Nube_Api_Uniandes/API/comando.sh```
 8. Nos dirigimos a la siguiente ruta ```cd /etc/systemd/system```
 9. Ejecutamos los siguiente comandos:
    * ```systemctl start apiGunicorn.service```
