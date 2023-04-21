@@ -10,6 +10,7 @@
 ## Segunda Entrega
 * [Escenario y pruebas de Estrés API REST y batch]()
 * [Arquitectura conclusiones y consideraciones](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/Arquitectura)
+* [Video demo de la configuración](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/Video-Entrega-I)
 # AMBIENTES
 ## Ambiente Entrega 1
 * [Ambiente desarrollado Entrega 1](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/Ambiente-Entrega-1)
