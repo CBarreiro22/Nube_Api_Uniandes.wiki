@@ -36,8 +36,9 @@ gunicorn --workers 3 --bind unix:api.sock -m 007 app:app
 </div>
 </br>
 
-9. Procedemos a configurar nginx, dado a esto ejecutamos el siguiente comando: ```nano /etc/nginx/sites-available/apiNginx```
-10. Escribimos lo siguiente:
+9. Instalar nginx ```sudo apt install nginx```
+10. Procedemos a configurar nginx, dado a esto ejecutamos el siguiente comando: ```nano /etc/nginx/sites-available/apiNginx```
+11. Escribimos lo siguiente:
 ```
 server {
     listen 80;
@@ -49,9 +50,9 @@ server {
     }
 }
 ```
-11. Procedmos ir al archivo de configuracion en la siguiente ruta ```/etc/nginx/nginx.conf``` y modificamos solo el usuario al cual pertenece el servidor y guardamos:
+12. Procedmos ir al archivo de configuracion en la siguiente ruta ```/etc/nginx/nginx.conf``` y modificamos solo el usuario al cual pertenece el servidor y guardamos:
 ```shell
-user [USER];
+user root;
 
 worker_processes 1;
 
@@ -71,10 +72,10 @@ http {
 
 }
 ```
-12.  Ejecutamos el siguiente comando ```ln -s /etc/nginx/sites-available/apiNginx /etc/nginx/sites-enabled```
-13. Realizamos verificacion de errores ```nginx -t``` en nginx
-14. SI ejecuta correctamente reiniciamos el servicio nginx ```systemctl restart nginx```
-15. Ahora dejamos nginx full para que la aplicacion solo se muestre por nginx, dado a esto ejecutamos lo sigueinte:
+13.  Ejecutamos el siguiente comando ```ln -s /etc/nginx/sites-available/apiNginx /etc/nginx/sites-enabled```
+14. Realizamos verificacion de errores ```nginx -t``` en nginx
+15. SI ejecuta correctamente reiniciamos el servicio nginx ```systemctl restart nginx```
+16. Ahora dejamos nginx full para que la aplicacion solo se muestre por nginx, dado a esto ejecutamos lo sigueinte:
     * ```ufw delete allow 5000```
     * ```ufw allow 'Nginx Full'```
-16. Comprobar en el navegador que aparesca Not found como se muestra a continuacion:
+17. Comprobar en el navegador que aparesca Not found como se muestra a continuacion:
