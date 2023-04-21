@@ -1,5 +1,4 @@
-# Configuracion maquina virtual API
-### Configuracion gunicorn con Nginx
+## Configuracion gunicorn con Nginx
 
 1. Se procede a descargar el repositorio con ```git clone```
 2. Ejcutar el comando ```sudo su```
