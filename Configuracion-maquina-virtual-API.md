@@ -13,8 +13,8 @@ Description=Gunicorn instance to serve API
 After=network.target
 
 [Service]
-User=[USER]
-Group=[USER]
+User=root
+Group=root
 WorkingDirectory=/home/[USER]/Nube_Api_Uniandes/API
 ExecStart=/home/[USER]/Nube_Api_Uniandes/API/comando.sh
 ```
