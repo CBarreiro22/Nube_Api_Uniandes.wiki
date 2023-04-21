@@ -1,6 +1,4 @@
-# Configuraciones ambientes en Cloud.
-
-## Configuracion maquina virtual API
+# Configuracion maquina virtual API
 ### Configuracion gunicorn con Nginx
 
 1. Se procede a descargar el repositorio con ```git clone```
