@@ -3,4 +3,8 @@
 </div>
 
 ## Caracteristicas computacionales
+### Maquina virtual API
+### Maquina virtual NFS
+### Maquina virtual WORKER
+
 
