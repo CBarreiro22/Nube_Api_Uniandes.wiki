@@ -24,7 +24,7 @@ Para la primera se entrega se desarrolla en ambiente aws en una instancia ec2 de
 </div>
 <br>
 
-Para la segunda se entrega se desarrolla en ambiente aws en una instancia ec2 de 2CPU y 2GB  de ram  donde se corrio el proyecto de convertidor de archivos, alli se realizan pruebas de capacidad con Jmeter para analizar el comportamiento del convertidor en el ec2
+Para la segunda se entrega se implemento en el ambiente de cloud con 4 instancias la primera para el despliegue del api, la segunda para el despliegue del worker, la tercera para NFs y base de datos cloud, alli se realizaron pruebas de capacidad con Jmeter para analizar el comportamiento del convertidor en el ec2
 
 <hr>
 
