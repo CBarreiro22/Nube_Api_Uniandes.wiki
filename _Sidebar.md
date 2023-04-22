@@ -8,7 +8,7 @@
 * [Video demo de la configuración](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/Video-Entrega-I)
 * [Descripción de la entrega 1](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/Descripcion-del-Proyecto)
 ## Segunda Entrega
-* [Escenario y pruebas de Estrés API REST y batch](Https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/API-REST)
+* [Escenario y pruebas de Estrés API REST y batch](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/API-REST)
 * [Arquitectura conclusiones y consideraciones](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/Arquitectura)
 * [Video demo de la configuración](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/Video-Entrega-II)
 * [Detalle de los endpoint en postman](https://documenter.getpostman.com/view/23921893/2s93XyTNsU)
