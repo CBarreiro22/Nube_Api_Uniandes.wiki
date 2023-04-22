@@ -3,7 +3,8 @@
 </div>
 
 ## Caracteristicas computacionales
-![image](https://user-images.githubusercontent.com/111206402/233760015-f08edee9-8a53-444a-b67d-bfbce6d4da5d.png)
+![image](https://user-images.githubusercontent.com/111206402/233800407-01e702db-df53-4a72-b07f-667638c6c855.png)
+
 
 ### Maquina virtual API
 * ​Tipo de maquina: custom-1-1024 
