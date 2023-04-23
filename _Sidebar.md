@@ -20,7 +20,7 @@
 * [Caracteristicas y funcionamiento ambiente](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/Ambiente-Entrega-2)
 ### Configuraciones ambientes
 * [Configuracion maquina virtual API](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/Configuracion-maquina-virtual-API)
-* [Configuraciones en maquina virtual WORKER]()
+* [Configuraciones en maquina virtual WORKER](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/Configuracion-ambiente-Worker)
 
 # EJECUCION DE PRUEBAS
 * [Evidencias de pruebas Entrega 1](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/Evidencias-de-prueba-entrega)
