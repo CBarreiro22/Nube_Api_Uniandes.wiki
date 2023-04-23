@@ -5,6 +5,17 @@
 ## Caracteristicas computacionales
 ![image](https://user-images.githubusercontent.com/111206402/233800407-01e702db-df53-4a72-b07f-667638c6c855.png)
 
+<div align="center">
+
+![image](https://user-images.githubusercontent.com/111206402/233852875-7fab5448-9820-464e-a560-036d37785116.png)
+
+
+</div>
+
+
+![image](https://user-images.githubusercontent.com/111206402/233852836-004c23fe-efd8-4ee6-8ba7-a86e0ab8c8aa.png)
+
+
 
 ### Maquina virtual API
 * ​Tipo de maquina: custom-1-1024 
