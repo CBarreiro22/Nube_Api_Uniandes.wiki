@@ -46,4 +46,12 @@
 * ​Zona: us-central1-a 
 * ​Serie: N1
 
+### Cloud SQL
+Especificaciones SQL Google Cloud:
+* Región : us-central1 (Iowa)
+* Versión de la base de datos: PostgreSQL 14.5
+* CPU virtuales: 4 CPU virtual(es)
+* Memoria: 26 GB
+* Almacenamiento: 20 GB
+
 
