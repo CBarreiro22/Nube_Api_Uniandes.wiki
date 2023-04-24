@@ -5,3 +5,4 @@
 [Documento de Arquitectura.pdf](https://github.com/CBarreiro22/Nube_Api_Uniandes/files/11245606/Documento.de.Arquitectura.pdf)
 
 ### Entrega 2
+[Documento de Arquitectura-Entrega 2](https://github.com/CBarreiro22/Nube_Api_Uniandes/files/11305404/Documento.de.Arquitectura-seman.3.pdf)
