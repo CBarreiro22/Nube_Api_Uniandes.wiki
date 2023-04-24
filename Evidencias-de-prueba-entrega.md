@@ -1,7 +1,15 @@
-# Entrega 1
+<div align="center">
+
+![image](https://user-images.githubusercontent.com/111206402/233876890-1bb85167-604b-4f3a-a8d3-3e5d73170c0c.png)
+
+</div>
+
+A continuacion se muestran los reportes generado por JMeter en los diversas Entregas
+
+# Entrega 1 (AWS)
 [Entrega 1](https://uniandes-my.sharepoint.com/:u:/g/personal/i_oliva_uniandes_edu_co/EfQyJTuXV-JOlbORuLpiH7kBWomo0JIT6kZDnDai7t3mRw?e=BD7jlp)
 
-# Entrega 2
+# Entrega 2 (Google Coud)
 
 [Resultados Escenario 1](https://github.com/CBarreiro22/Nube_Api_Uniandes/files/11304020/empaquetado.tar.gz)
 
