@@ -9,6 +9,11 @@ A continuacion se muestran los reportes generado por JMeter en los diversas Entr
 <hr>
 
 # Entrega 1 (AWS)
+
+
+<img width="100px" src="https://user-images.githubusercontent.com/111206402/233877031-dbe7c2bc-1d5f-42ba-8306-5aae261b3258.png">
+
+
 [Entrega 1](https://uniandes-my.sharepoint.com/:u:/g/personal/i_oliva_uniandes_edu_co/EfQyJTuXV-JOlbORuLpiH7kBWomo0JIT6kZDnDai7t3mRw?e=BD7jlp)
 
 
@@ -16,6 +21,9 @@ A continuacion se muestran los reportes generado por JMeter en los diversas Entr
 
 
 # Entrega 2 (Google Coud)
+
+<img width="100px" src="https://user-images.githubusercontent.com/111206402/233877153-d12be6be-9dad-440a-aa3d-d315fb9faf81.png">
+
 
 [Resultados Escenario 1](https://github.com/CBarreiro22/Nube_Api_Uniandes/files/11304020/empaquetado.tar.gz)
 
