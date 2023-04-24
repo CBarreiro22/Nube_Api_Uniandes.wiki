@@ -12,7 +12,7 @@
 * [Arquitectura conclusiones y consideraciones](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/Arquitectura)
 * [Video demo de la configuración](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/Video-Entrega-II)
 * [Detalle de los endpoint en postman](https://documenter.getpostman.com/view/23921893/2s93XyTNsU)
-* [Pasos para desplegar el proyecto localmente]()
+* [Pasos para desplegar el proyecto localmente](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/Correr-el-proyecto-localmente-Entrega-2)
 # AMBIENTES
 ## Ambiente Entrega 1
 * [Ambiente desarrollado Entrega 1](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/Ambiente-Entrega-1)
