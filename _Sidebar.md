@@ -14,6 +14,9 @@
 * [Detalle de los endpoint en postman](https://documenter.getpostman.com/view/23921893/2s93XyTNsU)
 * [Pasos para desplegar el proyecto localmente](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/Correr-el-proyecto-localmente-Entrega-2)
 ## Tercera Entrega
+* [Escenario y pruebas de Estrés API REST y batch](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/API-REST)
+* [Arquitectura conclusiones y consideraciones](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/Arquitectura)
+* [Video demo de la configuración](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/Video-Entrega-II)
 # AMBIENTES
 ## Ambiente Entrega 1
 * [Ambiente desarrollado Entrega 1](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/Ambiente-Entrega-1)
