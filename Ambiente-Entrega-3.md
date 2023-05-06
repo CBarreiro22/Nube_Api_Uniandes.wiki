@@ -1,3 +1,4 @@
 ## Configuraciones realizadas
 
-En primera instancia se va tiene
+Para esta entrega adicional, se utilizaron las siguientes herramientas de Cloud:
+
