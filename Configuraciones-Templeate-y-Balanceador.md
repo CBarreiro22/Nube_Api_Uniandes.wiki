@@ -65,6 +65,15 @@ Las demás configuraciones realizarlas por default.
 <img width="500px" src="https://user-images.githubusercontent.com/111206402/236651669-5bc86ec6-51bf-49da-b463-7868f26061f9.png">
 </div>
 
+<hr>
+
+4. Configuración del balanceo de carga
+<div align="center">
+
+<img width="500px" src="https://user-images.githubusercontent.com/111206402/236652313-ba6eaed4-1bbb-4230-9bbc-bd177c109410.png">
+
+
+</div>
 
 
 
