@@ -14,6 +14,8 @@ A continuación se va a explicar pasa a paso las configuraciones adicionales que
 
 Otros parámetros por default
 
+<hr>
+
 2. Realizar el templeate de la imagen de API
 
 <div align="center">
@@ -35,6 +37,8 @@ Las demás configuraciones realizarlas por default.
 <img src="https://user-images.githubusercontent.com/111206402/236650826-dc19701a-098d-47eb-acac-9772a84643e2.png" width="500px">
 </div>
 
+<hr>
+
 3. Se realiza la creación del instance group
 
 <div align="center">
@@ -50,6 +54,16 @@ Las demás configuraciones realizarlas por default.
    * Auto-scaling mode : *On add  and remove instance to and from the group*
    * Minimum number of instances: 1
    * Maximum number of instances: 3
+* Edit signal
+   * Signal Type: *CPU utilization*
+   * Target CPU utilization: *17%*
+* Port mapping
+   * Port name: *unicorn*
+   * POrt number: 50000
+
+<div align="center">
+<img width="500px" src="https://user-images.githubusercontent.com/111206402/236651669-5bc86ec6-51bf-49da-b463-7868f26061f9.png">
+</div>
 
 
 
