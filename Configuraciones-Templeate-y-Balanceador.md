@@ -92,6 +92,41 @@ Las demás configuraciones realizarlas por default.
 
 </div>
 
+### Parámetros
+
+* Configuraciones Frontend
+   * Ip puerto frontend 1
+      * Nombre: *http-ipv4*
+      * Protocolo: *HTTP*
+      * Nivel de servicio de red: *Premium*
+      * Direccion IP: *Efímera (34.117.203.128)*
+      * Puerto: *80*
+   * Ip puerto frontend 2
+      * Nombre: *http-ipv6*
+      * Protocolo: *HTTP*
+      * Nivel de servicio de red: *Premium*
+      * Dirección IP: *Efímera (2600:1901:0:5781::)*
+      * puerto: *80*
+* Configuraciones Backend:
+  * Servicio de backend
+      * Backend-services
+         * Tipo de backend: *Grupo de instancias*
+         * Protocolo: *HTTP*
+         * Puerto con nombre: *Unicorn*
+         * Tiempo de espera:  *30 Segundos*
+         * Grupo de instancias: *Instance-group-1*
+         * Número de puerto: *5000*
+         * Modo de balanceo: *Tasa*
+         * Máximo de RPS: 48
+         * Alcance: por instancia
+         * Capacidad: 100
+* Normas de enrutamiento:
+  * Modo : *Regla simple de host y ruta de acceso*
+  * Backend1: *backend-service*
+
+
+
+ 
 
 
 
