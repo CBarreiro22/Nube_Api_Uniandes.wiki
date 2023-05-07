@@ -16,7 +16,7 @@
 ## TERCERA ENTREGA
 * [Escenario y pruebas de Estrés API REST y batch](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/API-REST)
 * [Arquitectura, conclusiones y consideraciones](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/Arquitectura)
-* [Video demo de la configuración](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/Configuraciones-Templeate-y-Balanceador)
+* [Video demo de la configuración]()
 # AMBIENTES
 ## AMBIENTE ENTREGA 1
 * [Ambiente desarrollado Entrega 1](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/Ambiente-Entrega-1)
@@ -27,7 +27,7 @@
 * [Configuraciones en máquina virtual WORKER](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/Configuracion-ambiente-Worker)
 ## AMBIENTE ENTREGA 3
 * [Características y funcionamiento ambiente](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/Ambiente-Entrega-3)
-* [Configuraciones Templeate y Balanceador]()
+* [Configuraciones Templeate y Balanceador](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/Configuraciones-Templeate-y-Balanceador)
 # EJECUCIÓN DE PRUEBAS
 * [Evidencias de pruebas Entrega 1](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/Evidencias-de-prueba-entrega)
 * [Evidencias de pruebas Entrega 2](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/Evidencias-de-prueba-entrega)
