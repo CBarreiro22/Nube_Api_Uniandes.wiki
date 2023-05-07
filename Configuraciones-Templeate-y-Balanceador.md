@@ -67,9 +67,19 @@ Las demás configuraciones realizarlas por default.
 
 <hr>
 
-4. Creacion de la regla de firewall
+4. Creación de la regla de firewall
 
-* 
+* En Red de VPC se selecciona Firewall
+
+### Parámetros
+
+* Nombre: *app-allow-http*
+* Red: *my-internal-app*
+* Destinos: *Etiquetas de destino especificadas*
+* Etiquetas de destino: *lb-backend*
+* Filtro de origen: *Rangos de IPv4*
+* Rangos de IPv4 de origen: *0.0.0.0/0*
+* Protocolos y puertos: *Protocolos y puertos especificados; marque tcp y escriba 80*
 
 
 <hr>
