@@ -7,5 +7,5 @@
 
 ## Entrega 3
 
-[Plan_pruebas_Entrega2.pdf](https://github.com/CBarreiro22/Nube_Api_Uniandes/files/11415006/Plan.de.pruebas.2.pdf)
+[Plan_pruebas_Entrega3.pdf](https://github.com/CBarreiro22/Nube_Api_Uniandes/files/11415006/Plan.de.pruebas.2.pdf)
 
