@@ -24,7 +24,7 @@ Para esta entrega se realizó el ejercicio para autoescalar de acuerdo a la dema
 * ​Imagen: ubuntu-2204-jammy-v20230415 
 *​ Tamaño: 10 GB 
 * ​Firewalls: Allow HTTP traffic 
-* ​Zona: us-central1-a 
+* ​Zona: northamerica-northeast2-a
 * ​Serie: N1
 ### Máquina virtual WORKER
 * ​Tipo de máquina: custom-1-1024 
@@ -33,7 +33,7 @@ Para esta entrega se realizó el ejercicio para autoescalar de acuerdo a la dema
 * ​Imagen: Ubuntu-2204-jammy-v20230415 
 *​ Tamaño: 10 GB 
 * ​Firewalls: Allow HTTP traffic 
-* ​Zona: us-central1-a 
+* ​Zona: northamerica-northeast2-a
 * ​Serie: N1
 
 
