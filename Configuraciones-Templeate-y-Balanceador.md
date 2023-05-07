@@ -7,7 +7,7 @@ A continuación se va a explicar pasa a paso las configuraciones adicionales que
 <img src="https://user-images.githubusercontent.com/111206402/236650165-ce20d2a6-3ac8-42c4-9ef2-517cedd221fd.png" width="500px">
 </div>
 
-Parámetros:
+### Parámetros:
 * Source disk : <i> api </i>
 * Location: <i>Multi-regional</i>
 * Select Location: <i>us (multiple region in UNited state)</i>
@@ -20,7 +20,7 @@ Otros parámetros por default
 <img src="https://user-images.githubusercontent.com/111206402/236650565-c9487164-ba00-48ce-a480-1673c37dc557.png" width="500px">
 </div>
 
-Parámetros:
+### Parámetros:
 * Machine configuration:
    * Series: *N1*
    * CPU: *1*
@@ -34,6 +34,22 @@ Las demás configuraciones realizarlas por default.
 <div align="center">
 <img src="https://user-images.githubusercontent.com/111206402/236650826-dc19701a-098d-47eb-acac-9772a84643e2.png" width="500px">
 </div>
+
+3. Se realiza la creación del instance group
+
+<div align="center">
+
+<img src="https://user-images.githubusercontent.com/111206402/236650956-ec8be8bf-74c3-4911-81d8-3b5ae5b05f74.png" width="500px">
+
+</div>
+
+### Parámetros
+
+* Instance templeate: Instance-group-02
+* Auto-scaling
+   * Auto-scaling mode : *On add  and remove instance to and from the group*
+   * Minimum number of instances: 1
+   * Maximum number of instances: 3
 
 
 
