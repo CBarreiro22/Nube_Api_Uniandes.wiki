@@ -67,7 +67,14 @@ Las demás configuraciones realizarlas por default.
 
 <hr>
 
-4. Configuración del balanceo de carga
+4. Creacion de la regla de firewall
+
+* 
+
+
+<hr>
+
+5. Configuración del balanceo de carga
 <div align="center">
 
 <img width="500px" src="https://user-images.githubusercontent.com/111206402/236652313-ba6eaed4-1bbb-4230-9bbc-bd177c109410.png">
