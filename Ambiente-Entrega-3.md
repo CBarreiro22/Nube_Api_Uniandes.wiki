@@ -47,7 +47,7 @@ Especificaciones SQL Google Cloud:
 
 Dado a lo anterior se procedió a sacar una imagen del API ya con sus servicios y procesos automáticos, Luego de haber creado la imagen se creó el respectivo templete, para luego crear el instance group y luego conectarlo al balanceador. Luego de esto, la API podrá autoescalarse o incrementarse Horizontalmente para atender la demanda.
 
-Para conocer las configuraciones que se realizaron en el templeate [Haz click aquí CONFIGURACIÓN TEMPLEATE Y Balanceador]()
+Para conocer las configuraciones que se realizaron en el templeate [Haz click aquí CONFIGURACIÓN TEMPLEATE Y Balanceador](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/Configuraciones-Templeate-y-Balanceador)
 
 
 
