@@ -4,7 +4,7 @@
 
 </div>
 
-A continuacion se muestran los reportes generado por JMeter en los diversas Entregas
+A continuación se muestran los reportes generados por JMeter en las diversas Entregas
 
 <hr>
 
@@ -25,14 +25,14 @@ A continuacion se muestran los reportes generado por JMeter en los diversas Entr
 <img width="100px" src="https://user-images.githubusercontent.com/111206402/233877153-d12be6be-9dad-440a-aa3d-d315fb9faf81.png">
 
 
-[Resultados Escenario 1](https://github.com/CBarreiro22/Nube_Api_Uniandes/files/11304020/empaquetado.tar.gz)
+[Resultado Escenario 1](https://github.com/CBarreiro22/Nube_Api_Uniandes/files/11304020/empaquetado.tar.gz)
 
-[Resultados Escenario 2](https://github.com/CBarreiro22/Nube_Api_Uniandes/files/11304018/resultado_escenario2.tar.gz)
+[Resultado Escenario 2](https://github.com/CBarreiro22/Nube_Api_Uniandes/files/11304018/resultado_escenario2.tar.gz)
 
 <hr>
 
 # Entrega 3
-[Resultados Escenario 1 [1000000 peticines]](https://github.com/CBarreiro22/Nube_Api_Uniandes/files/11413605/test_results100000.tar.gz)
+[Resultado Escenario 1 [1000000 peticiones]](https://github.com/CBarreiro22/Nube_Api_Uniandes/files/11413605/test_results100000.tar.gz)
 
 
 
