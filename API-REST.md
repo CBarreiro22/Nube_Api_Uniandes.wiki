@@ -7,5 +7,4 @@
 
 ## Entrega 3
 
-[Plan_pruebas_Entrega3.pdf](https://github.com/CBarreiro22/Nube_Api_Uniandes/files/11415006/Plan.de.pruebas.2.pdf)
-
+[Plan de pruebas semana 3](https://github.com/CBarreiro22/Nube_Api_Uniandes/files/11417293/Plan.de.pruebas.pdf)
