@@ -18,7 +18,7 @@
 * [Arquitectura, conclusiones y consideraciones](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/Arquitectura)
 * [Video demo de la configuración](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/Video-Entrega-III)
 ## CUARTA ENTREGA
-* [Escenario y pruebas de Estrés API REST y batch](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/API-REST)
+* [Escenario y pruebas de Estrés API REST y batch](https://github.com/CBarreiro22/Nube_Api_Uniandes/files/11473684/Plan.de.desempeno.pdf)
 * [Arquitectura, conclusiones y consideraciones](https://github.com/CBarreiro22/Nube_Api_Uniandes/files/11473298/Documento.de.Arquitectura.pdf)
 * [Video demo de la configuración](https://github.com/CBarreiro22/Nube_Api_Uniandes/assets/111206402/0a00d335-8a24-4b06-b57a-304274c4eef5)
 # AMBIENTES
