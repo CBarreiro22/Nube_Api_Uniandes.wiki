@@ -35,5 +35,8 @@ A continuación se muestran los reportes generados por JMeter en las diversas En
 [Resultado Escenario 1 [1000000 peticiones]](https://github.com/CBarreiro22/Nube_Api_Uniandes/files/11413605/test_results100000.tar.gz)
 
 # Entrega 4
+[Prueba con 2 peticiones](https://github.com/CBarreiro22/Nube_Api_Uniandes/files/11473299/test_result.1.tar.gz)
+[test_result4.tar.gz](https://github.com/CBarreiro22/Nube_Api_Uniandes/files/11473300/test_result4.tar.gz)
+
 
 
