@@ -36,6 +36,14 @@ Para esta entrega se realizó el ejercicio para autoescalar de acuerdo a la dema
 * ​Zona: northamerica-northeast2-a
 * ​Serie: N1
 
+### Publicador
+![image](https://github.com/CBarreiro22/Nube_Api_Uniandes/assets/111206402/135c5e4d-6270-4236-a437-e735642c6549)
+
+
+
+### Suscriptor
+![image](https://github.com/CBarreiro22/Nube_Api_Uniandes/assets/111206402/a428d99f-a1c5-4d51-bed7-48252395deb8)
+
 
 ### Cloud SQL
 Especificaciones SQL Google Cloud:
@@ -45,9 +53,6 @@ Especificaciones SQL Google Cloud:
 * Memoria: 26 GB
 * Almacenamiento: 20 GB
 
-Dado a lo anterior se procedió a sacar una imagen del API ya con sus servicios y procesos automáticos, Luego de haber creado la imagen se creó el respectivo templete, para luego crear el instance group y luego conectarlo al balanceador. Luego de esto, la API podrá autoescalarse o incrementarse Horizontalmente para atender la demanda.
-
-Para conocer las configuraciones que se realizaron en el templeate [Haz click aquí CONFIGURACIÓN TEMPLEATE Y Balanceador](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/Configuraciones-Templeate-y-Balanceador)
 
 
 
