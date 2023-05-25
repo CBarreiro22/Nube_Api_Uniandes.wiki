@@ -22,7 +22,7 @@
 * [Arquitectura, conclusiones y consideraciones](https://github.com/CBarreiro22/Nube_Api_Uniandes/files/11473298/Documento.de.Arquitectura.pdf)
 * [Video demo de la configuración](https://github.com/CBarreiro22/Nube_Api_Uniandes/assets/111206402/0a00d335-8a24-4b06-b57a-304274c4eef5)
 ## QUINTA ENTREGA
-* [Videos demo de configuración](https://github.com/CBarreiro22/Nube_Api_Uniandes/assets/111206402/0a00d335-8a24-4b06-b57a-304274c4eef5)
+* [Videos demo de configuración](https://github.com/CBarreiro22/Nube_Api_Uniandes/wiki/Videos-configuracion-entrega-5)
 
 # AMBIENTES
 ## AMBIENTE ENTREGA 1
