@@ -70,4 +70,4 @@ resources:
 
 ## Cloud run
 
-
+Para cloud run se procedió a desplegarlo desde la consola shell
