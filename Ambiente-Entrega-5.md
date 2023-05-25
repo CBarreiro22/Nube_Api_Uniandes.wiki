@@ -70,4 +70,6 @@ resources:
 
 ## Cloud run
 
-Para cloud run se procedió a desplegarlo desde la consola shell
+Para cloud run se procedió a desplegarlo desde la consola shell, luego de tener el proyecto allí, nos dirigimos a la siguiente ubicación del  archivo <code>Nube_Api_Uniandes/WORKER </code>, ya estando alli ejecutamos el siguiente comando
+
+<code>gcloud run deploy mi-worker --source .</code>
