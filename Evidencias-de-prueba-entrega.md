@@ -48,5 +48,8 @@ A continuación se muestran los reportes generados por JMeter en las diversas En
 
 [Escenario de Descarga](https://github.com/CBarreiro22/Nube_Api_Uniandes/files/11582708/test-result.tar.gz)
 
+[Plan de pruebas - semana 8.pdf](https://github.com/CBarreiro22/Nube_Api_Uniandes/files/11585581/Plan.de.pruebas.-.semana.8.pdf)
+
+
 
 
